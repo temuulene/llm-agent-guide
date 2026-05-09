@@ -1,15 +1,15 @@
-# MotoCMS шалгах checklist
+# MotoCMS шалгах хуудас
 
-Энэ checklist нь MotoCMS admin дотор юуг шалгаж болох, hosting эсвэл server level дээр юуг заавал шалгах ёстойг салгаж өгнө.
+Энэ шалгах хуудас нь MotoCMS админ хэсэгт юуг шалгаж болох, харин хостинг эсвэл серверийн түвшинд юуг заавал шалгах ёстойг салгаж өгнө.
 
 ## A хэсэг: MotoCMS admin panel доторх шалгалт
 
-Ах чинь admin access-тэй бол эхлээд эдгээрийг шалгаж чадна.
+Ах чинь админ эрхтэй бол эхлээд эдгээрийг шалгаж чадна.
 
-### User ба access
+### Хэрэглэгч ба эрх
 
-- [ ] Бүх admin user-уудаа шалга.
-- [ ] Танихгүй эсвэл ашигладаггүй admin user-уудаа устга.
+- [ ] Бүх админ хэрэглэгчээ шалга.
+- [ ] Танихгүй эсвэл ашигладаггүй админ хэрэглэгчээ устга.
 - [ ] Role, permission-ууд гэнэт өөрчлөгдсөн эсэхийг шалга.
 
 ### Global code хэсгүүд
@@ -17,9 +17,9 @@
 - [ ] Header custom code-оо шалга.
 - [ ] Footer custom code-оо шалга.
 - [ ] Analytics snippet-ээ шалга.
-- [ ] Tag manager container эсвэл external tracking snippet-ээ шалга.
+- [ ] Tag manager container эсвэл гаднын tracking кодоо шалга.
 
-### Content ба widget
+### Контент ба widget
 
 - [ ] Custom HTML block-уудаа шалга.
 - [ ] Script widget-үүдээ шалга.
@@ -27,45 +27,45 @@
 - [ ] Form болон external form handler-уудаа шалга.
 - [ ] SEO field дотор injected script эсвэл suspicious redirect байгаа эсэхийг шалга.
 
-### Media ба upload
+### Медиа ба оруулсан файл
 
-- [ ] Сүүлд upload болсон файлуудаа шалга.
-- [ ] Хачин нэртэй эсвэл хачин extension-тэй file байгаа эсэхийг шалга.
+- [ ] Сүүлд оруулсан файлуудаа шалга.
+- [ ] Хачин нэртэй эсвэл хачин өргөтгөлтэй файл байгаа эсэхийг шалга.
 - [ ] Хэн ч танихгүй шинээр орсон asset байгаа эсэхийг шалга.
 
-### Admin дотор сэжигтэй гэж тооцох зүйлс
+### Админ хэсэгт сэжигтэй гэж тооцох зүйлс
 
 - [ ] Танихгүй domain-оос ачаалж буй JavaScript.
 - [ ] Hidden iframe embed.
 - [ ] Зөвхөн mobile, зөвхөн зарим улс, эсвэл зөвхөн зарим referrer дээр redirect хийдэг код.
 - [ ] Obfuscated буюу ойлгомжгүй, нуусан код.
 
-## B хэсэг: Hosting эсвэл server level шалгалт
+## B хэсэг: Хостинг эсвэл серверийн түвшний шалгалт
 
-Эдгээр нь ихэвчлэн hosting panel, SFTP эсвэл FTP, database access, эсвэл provider-ийн тусламж шаарддаг.
+Эдгээр нь ихэвчлэн hosting panel, SFTP эсвэл FTP, өгөгдлийн сангийн эрх, эсвэл үйлчилгээ үзүүлэгчийн тусламж шаарддаг.
 
 ### File system
 
-- [ ] Сүүлд өөрчлөгдсөн PHP file-уудаа шалга.
-- [ ] Сүүлд өөрчлөгдсөн JS file-уудаа шалга.
-- [ ] Template болон include file-уудаа шалга.
-- [ ] Upload directory дотор танихгүй file байгаа эсэхийг шалга.
-- [ ] Хачин нэртэй duplicate core file байгаа эсэхийг шалга.
+- [ ] Сүүлд өөрчлөгдсөн PHP файлуудаа шалга.
+- [ ] Сүүлд өөрчлөгдсөн JS файлуудаа шалга.
+- [ ] Template болон include файлуудаа шалга.
+- [ ] Upload directory дотор танихгүй файл байгаа эсэхийг шалга.
+- [ ] Хачин нэртэй duplicate core файл байгаа эсэхийг шалга.
 
 ### Redirect ба execution path
 
 - [ ] Redirect rule-уудаа шалга.
 - [ ] Scheduled task эсвэл cron job-уудаа шалга.
 - [ ] Page render болохоос өмнө ачаалагдаж буй external resource-уудыг шалга.
-- [ ] Shared include дотор malicious code орсон эсэхийг шалга.
+- [ ] Shared include дотор хорт код орсон эсэхийг шалга.
 
-### Database ба config
+### Өгөгдлийн сан ба тохиргоо
 
 - [ ] Configuration field-үүд дотор injected script value байгаа эсэхийг шалга.
 - [ ] Боломжтой бол танихгүй database user байгаа эсэхийг шалга.
 - [ ] Environment эсвэл config file-ууд сүүлд өөрчлөгдсөн эсэхийг шалга.
 
-### Provider-оос хүсэх зүйлс
+### Үйлчилгээ үзүүлэгчээс хүсэх зүйлс
 
 - [ ] Malware scan хүс.
 - [ ] Changed-file list хүс.
@@ -76,16 +76,16 @@
 
 Энэ богино хуваалтыг ашигла:
 
-- Хэрэв suspicious content нь MotoCMS custom code эсвэл widget дотор харагдаж байвал admin дотроос цэвэрлэгээгээ эхлүүл.
-- Хэрэв warning нь login page дээр өөр дээр нь гарч байвал асуудал admin content-оос гүн байж магадгүй гэж үз.
-- Хэрэв admin cleanup хийсний дараа redirect үлдвэл hosting-level inspection руу шууд шилж.
-- Хэрэв багт hosting access-тэй хүн байхгүй бол hosting account-ийг хянадаг хүн эсвэл provider рүү escalate хий.
+- Хэрэв suspicious content нь MotoCMS custom code эсвэл widget дотор харагдаж байвал админ хэсгээс цэвэрлэгээгээ эхлүүл.
+- Хэрэв warning нь login page дээр өөр дээр нь гарч байвал асуудал админ контентоос илүү гүн байж магадгүй гэж үз.
+- Хэрэв админ цэвэрлэгээ хийсний дараа redirect үлдвэл хостингийн түвшний шалгалт руу шууд шилж.
+- Хэрэв багт хостингийн эрхтэй хүн байхгүй бол хостингийн эрхийг хянадаг хүн эсвэл үйлчилгээ үзүүлэгч рүү escalate хий.
 
 ## D хэсэг: Хадгалах evidence
 
 - [ ] Warning-ийн screenshot.
 - [ ] Search Console issue type болон sample URL-ууд.
 - [ ] Suspicious admin user-уудын нэрс.
-- [ ] Site ачаалж буй suspicious domain-уудын жагсаалт.
+- [ ] Сайт ачаалж буй suspicious domain-уудын жагсаалт.
 - [ ] Hosting-оос авсан recently modified file-уудын жагсаалт.
 - [ ] Cleanup явцад хийсэн өөрчлөлтийн timeline.

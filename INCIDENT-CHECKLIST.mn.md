@@ -1,29 +1,29 @@
-# Unsafe болсон сайт дээр ажиллах нэг хуудасны incident checklist
+# Unsafe болсон сайт дээр ажиллах нэг хуудасны шалгах хуудас
 
-MotoCMS сайт Google Safe Browsing эсвэл Search Console дээр unsafe гэж гарсан үед энэ checklist-ийг ашигла.
+MotoCMS сайт Google Safe Browsing эсвэл Search Console дээр unsafe гэж гарсан үед энэ шалгах хуудсыг ашигла.
 
 ## Зогсож, зөв нэрлэ
 
-- [ ] Үүнийг энгийн website edit биш, security incident гэж үз.
+- [ ] Үүнийг энгийн вэбсайт засвар биш, аюулгүй байдлын осол гэж үз.
 - [ ] Байгууллагадаа шууд мэдэгд.
-- [ ] Цаг, үйлдэл, үр дүнтэй incident log эхлүүл.
+- [ ] Цаг, үйлдэл, үр дүнгээ тэмдэглэсэн журнал эхлүүл.
 
 ## Эхний 15 минут
 
 - [ ] Яг аль site, аль URL affected болсныг баталгаажуул.
-- [ ] Warning homepage дээр байна уу, admin login page дээр байна уу, эсвэл хоёуланд нь байна уу гэдгийг шалга.
+- [ ] Анхааруулга нүүр хуудсан дээр байна уу, админ нэвтрэх хуудсан дээр байна уу, эсвэл хоёуланд нь байна уу гэдгийг шалга.
 - [ ] Боломжтой бол Search Console Security Issues-ээ нээ.
-- [ ] Warning болон sample URL-уудын screenshot хадгал.
+- [ ] Анхааруулга болон sample URL-уудын screenshot хадгал.
 
 ## Эхний 60 минут
 
-- [ ] MotoCMS admin access хэнд байгааг баталгаажуул.
-- [ ] Hosting control panel access хэнд байгааг баталгаажуул.
-- [ ] SFTP эсвэл FTP access хэнд байгааг баталгаажуул.
-- [ ] Database access хэнд байгааг баталгаажуул.
-- [ ] Registrar болон DNS access хэнд байгааг баталгаажуул.
-- [ ] Search Console access хэнд байгааг баталгаажуул.
-- [ ] Цэвэрлэхээс өмнө full backup эсвэл hosting snapshot ав.
+- [ ] MotoCMS админ эрх хэнд байгааг баталгаажуул.
+- [ ] Hosting control panel эрх хэнд байгааг баталгаажуул.
+- [ ] SFTP эсвэл FTP эрх хэнд байгааг баталгаажуул.
+- [ ] Өгөгдлийн сангийн эрх хэнд байгааг баталгаажуул.
+- [ ] Registrar болон DNS эрх хэнд байгааг баталгаажуул.
+- [ ] Search Console эрх хэнд байгааг баталгаажуул.
+- [ ] Цэвэрлэхээс өмнө бүтэн backup эсвэл hosting snapshot ав.
 
 ## Credential аюулгүй байдал
 
@@ -36,7 +36,7 @@ MotoCMS сайт Google Safe Browsing эсвэл Search Console дээр unsafe 
 
 ## Хамгийн чухал анхааруулга
 
-- [ ] Хэрэв warning нь MotoCMS admin login page дээр өөр дээр нь гарч байвал password rotation, hosting-level inspection эхлээгүй байхад энгийн machine, browser-оос credential бүү оруул.
+- [ ] Хэрэв анхааруулга нь MotoCMS админ нэвтрэх хуудсан дээр өөр дээр нь гарч байвал нууц үг солих, хостингийн түвшний шалгалт эхлээгүй байхад энгийн төхөөрөмж, browser-оос нэвтрэх мэдээллээ бүү оруул.
 
 ## Search Console дээр хийх зүйлс
 
@@ -49,15 +49,15 @@ MotoCMS сайт Google Safe Browsing эсвэл Search Console дээр unsafe 
 
 - [ ] Admin user болон role-уудаа шалга.
 - [ ] Header, footer custom code-оо шалга.
-- [ ] Analytics, tag manager snippet-ээ шалга.
+- [ ] Analytics, tag manager кодоо шалга.
 - [ ] Custom HTML, script widget, popup, embed-үүдээ шалга.
-- [ ] Uploaded file, сэжигтэй media asset-уудаа шалга.
+- [ ] Оруулсан файл, сэжигтэй media asset-уудаа шалга.
 
 ## Hosting эсвэл file-level шалгалт
 
-- [ ] Hosting provider-оос malware scan хүс.
-- [ ] Сүүлд өөрчлөгдсөн file-уудын жагсаалт хүс.
-- [ ] Hidden redirect, obfuscated JavaScript, танихгүй PHP file, injected iframe байгаа эсэхийг шалга.
+- [ ] Хостингийн үйлчилгээ үзүүлэгчээс malware scan хүс.
+- [ ] Сүүлд өөрчлөгдсөн файлуудын жагсаалт хүс.
+- [ ] Hidden redirect, obfuscated JavaScript, танихгүй PHP файл, injected iframe байгаа эсэхийг шалга.
 - [ ] Ижил hosting account дээрх бусад site affected болсон эсэхийг шалга.
 
 ## Google review хүсэхээс өмнө
@@ -79,5 +79,5 @@ MotoCMS сайт Google Safe Browsing эсвэл Search Console дээр unsafe 
 
 - [ ] Ганц улс эсвэл ганц browser дээр warning гарсан болохоор false гэж бүү үз.
 - [ ] Цэвэрлэгээ дуусаагүй байхад Google review request бүү өг.
-- [ ] MotoCMS admin access ганцаараа хангалттай гэж бүү бод.
-- [ ] Credential эсвэл sensitive log-оо public AI tool руу бүү оруул.
+- [ ] MotoCMS админ эрх ганцаараа хангалттай гэж бүү бод.
+- [ ] Credential эсвэл sensitive log-оо нийтийн AI хэрэгсэл рүү бүү оруул.

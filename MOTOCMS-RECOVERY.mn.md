@@ -1,57 +1,57 @@
-# MotoCMS unsafe site сэргээх playbook
+# MotoCMS unsafe болсон сайтыг сэргээх заавар
 
-Энэ playbook нь MotoCMS сайт Google Safe Browsing эсвэл Search Console дээр unsafe гэж гарсан үед, ялангуяа visitors-ийг harmful website руу явуулж байна гэж анхааруулсан үед ашиглагдана.
+Энэ заавар нь MotoCMS сайт Google Safe Browsing эсвэл Search Console дээр unsafe гэж гарсан үед, ялангуяа хэрэглэгчдийг хортой сайт руу чиглүүлж байна гэж анхааруулсан үед ашиглагдана.
 
-Ийм үед энэ нь зүгээр нэг эвдэрсэн page биш.
-Ихэнхдээ compromise болсон гэсэн үг.
+Ийм үед энэ нь зүгээр нэг эвдэрсэн хуудас биш.
+Ихэнхдээ нэвтрэх эрх алдагдаж, сайт эвдэгдсэн гэсэн үг.
 
-## Энэ warning ихэвчлэн юу гэсэн үг вэ
+## Энэ анхааруулга ихэвчлэн юу гэсэн үг вэ
 
-Safe Browsing дээр harmful website руу явуулж байна гэж гарвал нийтлэг шалтгаанууд нь:
+Safe Browsing дээр хортой сайт руу чиглүүлж байна гэж гарвал нийтлэг шалтгаанууд нь:
 
 - malicious redirect
 - injected external JavaScript
 - iframe эсвэл embedded resource нь муу domain-оос ачаалж байгаа
-- server file-ууд hack болсон
-- admin эсвэл hosting credential алдагдсан
+- серверийн файлууд эвдэгдсэн
+- админ эсвэл хостингийн нэвтрэх мэдээлэл алдагдсан
 
 Чухал:
 Google өөрөө browser warning нь context-оос хамаарч өөр байж болно гэж тайлбарладаг.
-Тиймээс Search Console-ийн Security Issues report-ийг source of truth гэж үзэж шалга.
+Тиймээс Search Console-ийн Security Issues тайланг хамгийн найдвартай эх сурвалж гэж үзэж шалга.
 
 ## Эхний 2 цагт хийх зүйлс
 
-### 1. Үүнийг security incident гэж үз
+### 1. Үүнийг аюулгүй байдлын осол гэж үз
 
 - Байгууллагадаа шууд мэдэгд.
-- Энгийн website edit гэж бүү хар.
-- Цаг, үйлдэл, үр дүнтэй incident log хөтөл.
+- Энгийн вэбсайт засвар гэж бүү хар.
+- Цаг, үйлдэл, үр дүнгээ тэмдэглэсэн ослын журнал хөтөл.
 
-### 2. Хэрэгтэй бүх access-аа баталгаажуул
+### 2. Хэрэгтэй бүх нэвтрэх эрхээ баталгаажуул
 
 Хэн дараах зүйлийг хянаж байгааг тодорхой болго:
 
 - MotoCMS admin
 - hosting control panel
 - SFTP эсвэл FTP
-- database access
+- өгөгдлийн сангийн нэвтрэх эрх
 - domain registrar
 - DNS
 - Google Search Console
 - analytics, tag manager
 
-Хэрэв ах чинь зөвхөн MotoCMS admin access-тэй бол энэ нь хэрэгтэй ч бүрэн цэвэрлэхэд хангалтгүй байж болно.
+Хэрэв ах чинь зөвхөн MotoCMS админ эрхтэй бол энэ нь хэрэгтэй ч бүрэн цэвэрлэхэд хангалтгүй байж болно.
 
-Хэрэв Safe Browsing warning нь MotoCMS admin login page дээр өөр дээр нь гарч байвал password-аа сольж, hosting-level investigation эхлүүлэхээс өмнө credential оруулахыг эрсдэлтэй гэж үз.
+Хэрэв Safe Browsing анхааруулга нь MotoCMS-ийн нэвтрэх хуудсан дээр өөр дээр нь гарч байвал нууц үгээ сольж, хостингийн түвшний шалгалт эхлүүлэхээс өмнө нэвтрэх мэдээллээ оруулахыг эрсдэлтэй гэж үз.
 
-### 3. Өөрчлөлт хийхээс өмнө backup ав
+### 3. Өөрчлөлт хийхээс өмнө нөөц хуулбар ав
 
-- full site backup эсвэл hosting snapshot ав
-- боломжтой бол database export хий
-- сэжигтэй page, script-ийн хуулбарыг investigation-д хадгал
+- бүтэн сайтын backup эсвэл хостингийн snapshot ав
+- боломжтой бол өгөгдлийн санг export хий
+- сэжигтэй хуудас, script-ийн хуулбарыг шалгалтад хадгал
 
 Анхаар:
-Backup бол safety copy болохоос clean state-ийн баталгаа биш.
+Backup бол аюулгүй хадгалсан хуулбар болохоос цэвэр төлөвийн баталгаа биш.
 
 ### 4. Нууц үгүүдээ соль
 
@@ -62,9 +62,9 @@ Backup бол safety copy болохоос clean state-ийн баталгаа �
 - SFTP эсвэл FTP user
 - database user
 - registrar account
-- recovery flow-т холбоотой admin email account
+- сэргээх үйл явцтай холбоотой админ имэйл
 
-Хэрэв боломжтой бол two-factor authentication асаа.
+Хэрэв боломжтой бол хоёр шатлалт баталгаажуулалт асаа.
 
 ## Google тал дээр эхэлж шалгах зүйлс
 
@@ -77,41 +77,41 @@ Backup бол safety copy болохоос clean state-ийн баталгаа �
 - илэрсэн огноо
 - нэгээс олон issue байгаа эсэх
 
-Ганц browser, ганц улсаас warning харагдсан эсэх дээр бүү найд.
+Ганц browser, ганц улсаас анхааруулга харагдсан эсэх дээр бүү найд.
 
 ### 2. URL Inspection
 
 Дараах URL дээр шалга:
 
-- homepage
-- шаардлагатай бол admin login page
+- нүүр хуудас
+- шаардлагатай бол админ нэвтрэх хуудас
 - Security Issues дээр гарсан URL-ууд
 
 ### 3. Safe Browsing status page
 
-Public status checker нь хурдан signal өгнө.
-Гэхдээ owner-level шалгалтад Search Console илүү чухал.
+Нийтийн status checker нь хурдан дохио өгнө.
+Гэхдээ эзэмшигчийн түвшний шалгалтад Search Console илүү чухал.
 
 ## MotoCMS дотор эхэлж шалгах зүйлс
 
-MotoCMS admin бол хурдан triage хийх сайн эхлэл.
+MotoCMS админ хэсэг бол хурдан анхан шатны шалгалт хийх сайн эхлэл.
 Сүүлд нэмэгдсэн, танихгүй, шаардлагагүй зүйлсийг шалга.
 
 Эхэлж шалгах хэсгүүд:
 
-- танихгүй admin user болон role change
+- танихгүй админ хэрэглэгч болон role change
 - header, footer custom code
-- external script ачаалдаг analytics snippet
+- гаднын script ачаалдаг analytics snippet
 - HTML widget, embed, popup, third-party block
 - SEO field доторх сэжигтэй script эсвэл redirect
-- uploaded file, media asset доторх сэжигтэй нэртэй файл
+- оруулсан файл, media asset доторх сэжигтэй нэртэй файл
 
 Хэрэв redirect зөвхөн зарим улс, төхөөрөмж, browser дээр гарч байвал conditional redirect эсвэл third-party script сэжиглэ.
 
-## Hosting эсвэл file level дээр шалгах зүйлс
+## Хостинг эсвэл файл түвшинд шалгах зүйлс
 
 Ихэнхдээ хамгийн чухал хэсэг нь энэ.
-Hosting эсвэл SFTP access-тэй хүнээр дараахыг шалгуул:
+Хостинг эсвэл SFTP эрхтэй хүнээр дараахыг шалгуул:
 
 - сүүлд өөрчлөгдсөн PHP, JS, HTML, template file
 - hidden iframe эсвэл obfuscated JavaScript
@@ -120,7 +120,7 @@ Hosting эсвэл SFTP access-тэй хүнээр дараахыг шалгуу
 - upload folder доторх танихгүй файл
 - common include эсвэл shared template file доторх injected code
 
-Hosting provider-оос дараахыг хүс:
+Хостингийн үйлчилгээ үзүүлэгчээс дараахыг хүс:
 
 - account malware scan
 - changed-file list
@@ -130,32 +130,32 @@ Hosting provider-оос дараахыг хүс:
 
 Хамгийн бага эрсдэлтэй, хамгийн баталгаатай аргыг сонго.
 
-### Option A: Гараар цэвэрлэх
+### Хувилбар A: Гараар цэвэрлэх
 
-Зөвхөн malicious code хаана байгааг тодорхой мэдэж, scope-ийг ойлгож байвал ашигла.
+Зөвхөн хорт код хаана байгааг тодорхой мэдэж, хамрах хүрээг нь ойлгож байвал ашигла.
 
 - malicious script, redirect-ийг устга
 - suspicious admin user-ийг устга
 - harmful upload, injected widget-ийг устга
 - MotoCMS core, theme, extension update байвал update хий
 
-### Option B: Known-clean backup-оос restore хийх
+### Хувилбар B: Цэвэр backup-оос сэргээх
 
-Compromise-оос өмнөх цэвэр backup байгаа, түүндээ итгэж байвал ашигла.
+Эвдрэлээс өмнөх цэвэр backup байгаа, түүндээ итгэж байвал ашигла.
 
 - clean point-оос file, database restore хий
 - дараа нь credential-ээ сольж, software update хий
 - entry point-ийг ойлгохын тулд одоогийн suspicious file-уудтай харьцуул
 
-### Option C: Critical file-уудаа дахин босгох
+### Хувилбар C: Гол файлуудаа шинээр босгох
 
-Одоогийн file ч итгэлгүй, backup ч итгэлгүй бол хэрэглэ.
+Одоогийн файл ч итгэлгүй, backup ч итгэлгүй бол хэрэглэ.
 
 - clean MotoCMS file-уудаа дахин тавь
 - зөвхөн clean content-оо migrate хий
 - integration-уудаа нэг нэгээр нь буцааж нэм
 
-## Review request өгөхөөс өмнө
+## Дахин шалгуулах хүсэлт өгөхөөс өмнө
 
 Хэт эрт Request Review дарж болохгүй.
 
@@ -180,7 +180,7 @@ Google review request дээрээ дараахыг тодорхой тайлб�
 ### Эхний 4 цаг
 
 - байгууллагадаа мэдэгд
-- access-уудаа цуглуул
+- нэвтрэх эрхүүдээ цуглуул
 - snapshot, backup ав
 - password-уудаа соль
 - Search Console issue, sample URL-уудаа шалга
@@ -189,7 +189,7 @@ Google review request дээрээ дараахыг тодорхой тайлб�
 
 - MotoCMS admin дотор injected code, unknown user шалга
 - hosting file, recent modification шалга
-- provider-оос malware scan, changed-file list ав
+- үйлчилгээ үзүүлэгчээс malware scan, changed-file list ав
 - malicious code path-ийг арилга эсвэл isolate хий
 
 ### 12-24 дахь цаг
@@ -206,9 +206,9 @@ AI хэрэгтэй, гэхдээ secrets-д биш.
 Аюулгүй хэрэглээ:
 
 - cleanup checklist болгох
-- manager update draft хийх
-- technical finding-ийг plain English болгох
-- hosting provider-д бичих message бэлдэх
+- удирдлагад өгөх тайлбарын ноорог гаргах
+- technical finding-ийг энгийн англи хэл рүү хөрвүүлэх
+- хостингийн үйлчилгээ үзүүлэгчид илгээх message бэлдэх
 - raw incident note-уудаас timeline гаргах
 
 Бүү paste хий:
@@ -218,7 +218,7 @@ AI хэрэгтэй, гэхдээ secrets-д биш.
 - confidential config file
 - personal data
 
-## Manager update template
+## Удирдлагад өгөх тайлбарын загвар
 
 Ингэж хэлж болно:
 
@@ -228,7 +228,7 @@ AI хэрэгтэй, гэхдээ secrets-д биш.
 
 Хамгийн чухал санаа нь энэ:
 
-MotoCMS admin access хэрэгтэй.
-Гэхдээ халдвар hosting file, server rule, editor-оос гадуур injected script дотор байвал admin access ганцаараа бүрэн шийдэхгүй.
+MotoCMS админ эрх хэрэгтэй.
+Гэхдээ халдвар хостингийн файл, серверийн дүрэм, editor-оос гадуур шургалуулсан script дотор байвал админ эрх ганцаараа бүрэн шийдэхгүй.
 
-Шаардлагатай бол ах чинь cleanup-ийн хамгийн зохион байгуулалттай coordinator нь байж чадна. Hosting provider эсвэл file-level access-тэй хүн remediation-ийн нэг хэсгийг хийсэн ч гэсэн энэ нь үнэ цэнэтэй үүрэг хэвээр байна.
+Шаардлагатай бол ах чинь cleanup-ийн хамгийн зохион байгуулалттай зохицуулагч нь байж чадна. Хостингийн үйлчилгээ үзүүлэгч эсвэл файл түвшний эрхтэй хүн засварын нэг хэсгийг хийсэн ч гэсэн энэ нь үнэ цэнтэй үүрэг хэвээр байна.
