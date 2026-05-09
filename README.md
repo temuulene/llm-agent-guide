@@ -8,6 +8,8 @@ This repository now includes:
 
 - an expanded English guide in this file
 - a Mongolian guide in `GUIDE.mn.md`
+- an English MotoCMS recovery playbook in `MOTOCMS-RECOVERY.md`
+- a Mongolian MotoCMS recovery playbook in `MOTOCMS-RECOVERY.mn.md`
 - an English website in `index.html`
 - a Mongolian website in `mn/index.html`
 
@@ -45,6 +47,55 @@ Use it like a field manual.
 
 The mistake is not failing.
 The mistake is reading about AI for weeks without using it on real work.
+
+## Emergency: If a MotoCMS Site Is Flagged as Unsafe
+
+This is no longer a generic website improvement situation.
+It is an incident response situation.
+
+If Google Safe Browsing says the site is unsafe and that it sends visitors to harmful websites, the most likely pattern is:
+
+- a malicious redirect
+- an injected external script or iframe
+- compromised admin or hosting credentials
+- hacked files outside the normal page editor
+
+Important:
+Google warns that browser warnings can vary by browsing context.
+Search Console Security Issues should be treated as the source of truth when you verify what was found and whether it is fixed.
+
+### What to do first
+
+1. Notify the organization and stop treating this as a normal content-editing task.
+2. Confirm access to all critical systems: MotoCMS admin, hosting control panel, SFTP or FTP, database access, domain registrar, DNS, Search Console, analytics, and tag managers.
+3. Take a full backup or snapshot before changing anything, but do not assume the backup is clean.
+4. Change passwords for MotoCMS admin, hosting, SFTP or FTP, database users, registrar, and any connected admin email accounts.
+5. Look in Search Console Security Issues for the exact category and sample affected URLs.
+6. Ask the hosting provider to scan the account and provide a list of recently modified files.
+
+### Why admin access might not be enough
+
+MotoCMS admin access helps, but it may not be sufficient.
+If the infection lives in server files, injected scripts, redirect rules, or hosting-level code, someone also needs hosting and file-level access.
+
+If your brother only has MotoCMS admin access and not hosting or SFTP access, he should still lead the process, but he will need help from whoever controls the server.
+
+### Where to inspect first in a MotoCMS setup
+
+Common places to inspect first:
+
+- admin users and roles
+- header and footer custom code
+- analytics or tag manager snippets
+- custom HTML or script widgets
+- popups, embeds, and third-party integrations
+- uploaded files or unusual media assets
+- files on the hosting account that changed recently
+
+If you want the detailed version, use these playbooks:
+
+- `MOTOCMS-RECOVERY.md`
+- `MOTOCMS-RECOVERY.mn.md`
 
 ## The Big Opportunity
 

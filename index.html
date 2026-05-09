@@ -19,6 +19,7 @@
         <div class="nav-links" id="nav-links">
           <a href="#why">Why now</a>
           <a href="#stack">Starter stack</a>
+          <a href="#emergency">Emergency</a>
           <a href="#sprint">7-day sprint</a>
           <a href="#website">Website</a>
           <a href="#lab">Lab work</a>
@@ -105,6 +106,53 @@
             <h3>Do not build around paid-only tools yet</h3>
             <p>Claude Code, Perplexity Labs, and heavier Codex workflows are useful later, but they are not the right starting point for a no-budget plan.</p>
           </article>
+        </div>
+      </section>
+
+      <section class="section reveal" id="emergency">
+        <div class="section-heading">
+          <p class="eyebrow">Emergency recovery</p>
+          <h2>If a MotoCMS site is flagged as unsafe, stop treating it like a normal website task.</h2>
+        </div>
+        <div class="grid-two">
+          <article class="card accent-card">
+            <h3>Most likely meaning</h3>
+            <p>If Safe Browsing says the site sends visitors to harmful websites, think malicious redirect, injected script, hacked files, or compromised credentials.</p>
+          </article>
+          <article class="card">
+            <h3>Most important reality check</h3>
+            <p>MotoCMS admin access is useful, but it may not be enough. If the malicious code lives in hosting files, redirects, or server rules, someone also needs hosting or SFTP access.</p>
+          </article>
+        </div>
+        <div class="tool-grid">
+          <article class="tool-card">
+            <h3>1. Start incident mode</h3>
+            <p>Notify the organization, keep a written timeline, and stop treating this like a normal content edit.</p>
+          </article>
+          <article class="tool-card">
+            <h3>2. Confirm all access</h3>
+            <p>Gather MotoCMS admin, hosting panel, SFTP or FTP, database, DNS, registrar, Search Console, analytics, and tag manager access.</p>
+          </article>
+          <article class="tool-card">
+            <h3>3. Snapshot first</h3>
+            <p>Take a full backup or hosting snapshot before cleanup, but do not assume the backup is clean.</p>
+          </article>
+          <article class="tool-card">
+            <h3>4. Rotate credentials</h3>
+            <p>Change passwords for admin users, hosting, SFTP or FTP, database, registrar, and recovery email accounts.</p>
+          </article>
+          <article class="tool-card">
+            <h3>5. Inspect the right places</h3>
+            <p>Check Search Console Security Issues, MotoCMS custom code areas, unknown admin users, third-party scripts, and recently modified hosting files.</p>
+          </article>
+          <article class="tool-card">
+            <h3>6. Request review only after cleanup</h3>
+            <p>Google wants all listed issues fixed before you request review in Search Console.</p>
+          </article>
+        </div>
+        <div class="hero-actions section-actions">
+          <a class="button button-primary" href="https://search.google.com/search-console/security-issues" target="_blank" rel="noreferrer">Open Security Issues report</a>
+          <a class="button button-secondary" href="https://support.google.com/webmasters/answer/9044101" target="_blank" rel="noreferrer">Read Google cleanup guidance</a>
         </div>
       </section>
 

@@ -37,6 +37,57 @@ Field manual шиг ашигла.
 Хамгийн том алдаа бол буруу оролдох биш.
 Хамгийн том алдаа бол олон хоног уншаад, бодит ажил дээрээ огт туршихгүй байх.
 
+## Онцгой нөхцөл: MotoCMS сайт unsafe болсон бол
+
+Энэ нь энгийн website сайжруулах ажил биш болсон гэсэн үг.
+Энэ бол incident response ажил.
+
+Хэрэв Google Safe Browsing дээр сайт unsafe гэж гарч, visitors-ийг harmful website руу явуулж байна гэж байвал хамгийн боломжит шалтгаанууд нь:
+
+- malicious redirect
+- injected script эсвэл iframe
+- admin эсвэл hosting access compromise болсон
+- page editor-оос гадуур файлд хорт код орсон
+
+Чухал:
+Google өөрөө browser warning нь context-оос хамаарч өөр байж болно гэж тайлбарладаг.
+Тиймээс яг юу илэрсэн, цэвэрлэгдсэн эсэхийг шалгахдаа Search Console Security Issues-ийг source of truth гэж үз.
+
+### Юуны түрүүнд хийх зүйлс
+
+1. Байгууллагадаа мэдэгдээд, үүнийг энгийн content edit гэж бүү үз.
+2. Дараах access-уудыг баталгаажуул: MotoCMS admin, hosting control panel, SFTP эсвэл FTP, database, domain registrar, DNS, Search Console, analytics, tag manager.
+3. Өөрчлөлт хийхээс өмнө full backup эсвэл snapshot ав, гэхдээ тэр backup-ийг цэвэр гэж бүү үз.
+4. MotoCMS admin, hosting, SFTP эсвэл FTP, database, registrar, admin email-уудын нууц үгийг соль.
+5. Search Console Security Issues дотроос яг ямар issue, ямар sample URL-ууд гарсныг шалга.
+6. Hosting provider-оос account scan хийлгээд сүүлд өөрчлөгдсөн файлуудын жагсаалт ав.
+
+### Яагаад зөвхөн admin access хангалтгүй байж болох вэ
+
+MotoCMS admin access хэрэгтэй.
+Гэхдээ ганцаараа хангалтгүй байж болно.
+
+Хэрэв халдвар нь server file, redirect rule, injected script, hosting-level code дотор байвал hosting болон file-level access заавал хэрэгтэй.
+
+Хэрэв ах чинь зөвхөн MotoCMS admin access-тэй, hosting эсвэл SFTP access байхгүй бол процессыг удирдаж болно. Гэхдээ server access-тэй хүн эсвэл provider-ийн тусламж хэрэгтэй болно.
+
+### MotoCMS орчинд эхэлж шалгах газрууд
+
+Эхэлж шалгах нийтлэг хэсгүүд:
+
+- admin users ба roles
+- header, footer custom code
+- analytics эсвэл tag manager snippet
+- custom HTML эсвэл script widget
+- popup, embed, third-party integration
+- uploaded file болон сэжигтэй media asset
+- hosting account дээр сүүлд өөрчлөгдсөн file-ууд
+
+Дэлгэрэнгүй playbook-ууд:
+
+- `MOTOCMS-RECOVERY.md`
+- `MOTOCMS-RECOVERY.mn.md`
+
 ## Яагаад одоо эхлэх хэрэгтэй вэ
 
 Олон хүн AI-ийг одоо ч search box шиг ашиглаж байна.
