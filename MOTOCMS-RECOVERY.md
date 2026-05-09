@@ -40,6 +40,8 @@ You need to know who controls:
 
 If your brother only has MotoCMS admin access, that is helpful, but it may not be enough to fully clean the site.
 
+If the Safe Browsing warning appears on the MotoCMS admin login page itself, treat credential entry as risky until you have rotated passwords and started hosting-level investigation.
+
 ### 3. Take backups before changing anything
 
 - Take a full site backup or hosting snapshot.

@@ -42,6 +42,8 @@ Google өөрөө browser warning нь context-оос хамаарч өөр ба
 
 Хэрэв ах чинь зөвхөн MotoCMS admin access-тэй бол энэ нь хэрэгтэй ч бүрэн цэвэрлэхэд хангалтгүй байж болно.
 
+Хэрэв Safe Browsing warning нь MotoCMS admin login page дээр өөр дээр нь гарч байвал password-аа сольж, hosting-level investigation эхлүүлэхээс өмнө credential оруулахыг эрсдэлтэй гэж үз.
+
 ### 3. Өөрчлөлт хийхээс өмнө backup ав
 
 - full site backup эсвэл hosting snapshot ав

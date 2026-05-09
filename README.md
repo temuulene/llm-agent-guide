@@ -80,6 +80,9 @@ If the infection lives in server files, injected scripts, redirect rules, or hos
 
 If your brother only has MotoCMS admin access and not hosting or SFTP access, he should still lead the process, but he will need help from whoever controls the server.
 
+If the browser warning appears on the MotoCMS admin login URL itself, assume the admin page may also be compromised.
+Do not casually type credentials into that page from a normal machine and browser until password rotation and hosting-level inspection are already underway.
+
 ### Where to inspect first in a MotoCMS setup
 
 Common places to inspect first:

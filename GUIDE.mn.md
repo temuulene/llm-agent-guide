@@ -71,6 +71,9 @@ MotoCMS admin access хэрэгтэй.
 
 Хэрэв ах чинь зөвхөн MotoCMS admin access-тэй, hosting эсвэл SFTP access байхгүй бол процессыг удирдаж болно. Гэхдээ server access-тэй хүн эсвэл provider-ийн тусламж хэрэгтэй болно.
 
+Хэрэв browser warning нь MotoCMS admin login URL дээр өөр дээр нь гарч байвал admin page өөрөө compromise болсон байж магадгүй гэж үз.
+Тиймээс password rotation, hosting-level inspection эхлээгүй байхад энгийн machine, энгийн browser-оос credential-ээ бүү оруул.
+
 ### MotoCMS орчинд эхэлж шалгах газрууд
 
 Эхэлж шалгах нийтлэг хэсгүүд:
