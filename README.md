@@ -10,6 +10,10 @@ This repository now includes:
 - a Mongolian guide in `GUIDE.mn.md`
 - an English MotoCMS recovery playbook in `MOTOCMS-RECOVERY.md`
 - a Mongolian MotoCMS recovery playbook in `MOTOCMS-RECOVERY.mn.md`
+- a one-page incident checklist in `INCIDENT-CHECKLIST.md`
+- a Mongolian one-page incident checklist in `INCIDENT-CHECKLIST.mn.md`
+- a MotoCMS inspection checklist in `MOTOCMS-INSPECTION-CHECKLIST.md`
+- a Mongolian MotoCMS inspection checklist in `MOTOCMS-INSPECTION-CHECKLIST.mn.md`
 - an English website in `index.html`
 - a Mongolian website in `mn/index.html`
 
@@ -99,6 +103,13 @@ If you want the detailed version, use these playbooks:
 
 - `MOTOCMS-RECOVERY.md`
 - `MOTOCMS-RECOVERY.mn.md`
+
+If you want the fastest action documents during an incident, use these checklists:
+
+- `INCIDENT-CHECKLIST.md`
+- `INCIDENT-CHECKLIST.mn.md`
+- `MOTOCMS-INSPECTION-CHECKLIST.md`
+- `MOTOCMS-INSPECTION-CHECKLIST.mn.md`
 
 ## The Big Opportunity
 

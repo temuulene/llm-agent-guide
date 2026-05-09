@@ -91,6 +91,13 @@ MotoCMS admin access хэрэгтэй.
 - `MOTOCMS-RECOVERY.md`
 - `MOTOCMS-RECOVERY.mn.md`
 
+Хамгийн хурдан ашиглах checklist-ууд:
+
+- `INCIDENT-CHECKLIST.md`
+- `INCIDENT-CHECKLIST.mn.md`
+- `MOTOCMS-INSPECTION-CHECKLIST.md`
+- `MOTOCMS-INSPECTION-CHECKLIST.mn.md`
+
 ## Яагаад одоо эхлэх хэрэгтэй вэ
 
 Олон хүн AI-ийг одоо ч search box шиг ашиглаж байна.
