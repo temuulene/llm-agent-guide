@@ -1,5 +1,9 @@
 # LLM Agent Guide for Real Work
 
+Live English site: https://temuulene.github.io/llm-agent-guide/
+Live Mongolian site: https://temuulene.github.io/llm-agent-guide/mn/
+GitHub repository: https://github.com/temuulene/llm-agent-guide
+
 This repository now includes:
 
 - an expanded English guide in this file
